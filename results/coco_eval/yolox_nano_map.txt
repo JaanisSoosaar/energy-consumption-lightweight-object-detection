@@ -1,0 +1,32 @@
+Model: yolox_nano
+Images evaluated: 5000
+Total detections: 748741
+Inference time: 148.8s (0.029755s/image)
+
+=== COCO summary (rounded to 3 decimals) ===
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.258
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.414
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.270
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.082
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.275
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.409
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.242
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.384
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.420
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.157
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.473
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.631
+
+=== Full precision metrics ===
+mAP_50_95: 0.257862
+AP50: 0.414409
+AP75: 0.269509
+AP_small: 0.082064
+AP_medium: 0.274917
+AP_large: 0.409313
+AR@1: 0.241626
+AR@10: 0.383695
+AR@100: 0.419728
+AR_small: 0.156747
+AR_medium: 0.472885
+AR_large: 0.630517

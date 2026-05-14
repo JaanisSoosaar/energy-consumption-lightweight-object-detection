@@ -1,0 +1,17 @@
+{
+  "run_label": "yolov8n_coco_rep01",
+  "timestamp": "20260507_174818",
+  "model": "yolov8n",
+  "dataset": "coco",
+  "repetition": 1,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 182.9048434159995,
+  "wall_time_start": 1778165298.6876774,
+  "wall_time_end": 1778165481.5925195,
+  "n_inferences": 2787,
+  "n_dataset_loops": 1,
+  "temp_start_c": 29.0,
+  "temp_end_c": 66.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/yolov8n_coco_rep01_20260507_174818_rapl.csv"
+}

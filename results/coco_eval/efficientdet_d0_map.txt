@@ -1,0 +1,32 @@
+Model: efficientdet_d0
+Images evaluated: 5000
+Total detections: 500000
+Inference time: 1021.1s (0.204218s/image)
+
+=== COCO summary (rounded to 3 decimals) ===
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.338
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.521
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.354
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.129
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.394
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.533
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.291
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.444
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.469
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.193
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.555
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.692
+
+=== Full precision metrics ===
+mAP_50_95: 0.338047
+AP50: 0.520984
+AP75: 0.354225
+AP_small: 0.129336
+AP_medium: 0.393807
+AP_large: 0.533034
+AR@1: 0.291174
+AR@10: 0.443726
+AR@100: 0.469447
+AR_small: 0.192997
+AR_medium: 0.555131
+AR_large: 0.692128

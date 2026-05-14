@@ -1,0 +1,32 @@
+Model: ssdlite
+Images evaluated: 5000
+Total detections: 1498338
+Inference time: 224.7s (0.044934s/image)
+
+=== COCO summary (rounded to 3 decimals) ===
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.213
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.343
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.221
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.011
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.202
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.444
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.208
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.307
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.334
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.043
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.344
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.643
+
+=== Full precision metrics ===
+mAP_50_95: 0.212687
+AP50: 0.343000
+AP75: 0.220791
+AP_small: 0.010773
+AP_medium: 0.201556
+AP_large: 0.443639
+AR@1: 0.208436
+AR@10: 0.306798
+AR@100: 0.333834
+AR_small: 0.042539
+AR_medium: 0.344317
+AR_large: 0.642815

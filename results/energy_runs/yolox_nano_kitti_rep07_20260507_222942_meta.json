@@ -1,0 +1,17 @@
+{
+  "run_label": "yolox_nano_kitti_rep07",
+  "timestamp": "20260507_222942",
+  "model": "yolox_nano",
+  "dataset": "kitti",
+  "repetition": 7,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 182.84447561499837,
+  "wall_time_start": 1778182182.9664245,
+  "wall_time_end": 1778182365.8108993,
+  "n_inferences": 3622,
+  "n_dataset_loops": 3,
+  "temp_start_c": 43.0,
+  "temp_end_c": 60.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/yolox_nano_kitti_rep07_20260507_222942_rapl.csv"
+}

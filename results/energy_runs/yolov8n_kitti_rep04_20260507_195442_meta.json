@@ -1,0 +1,17 @@
+{
+  "run_label": "yolov8n_kitti_rep04",
+  "timestamp": "20260507_195442",
+  "model": "yolov8n",
+  "dataset": "kitti",
+  "repetition": 4,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 182.80245241800003,
+  "wall_time_start": 1778172883.5122042,
+  "wall_time_end": 1778173066.3146558,
+  "n_inferences": 3561,
+  "n_dataset_loops": 3,
+  "temp_start_c": 41.0,
+  "temp_end_c": 63.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/yolov8n_kitti_rep04_20260507_195442_rapl.csv"
+}

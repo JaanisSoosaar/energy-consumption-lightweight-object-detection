@@ -1,0 +1,6 @@
+Model,COCO J/img,KITTI J/img
+YOLOX-Nano,0.420 ± 0.005,0.480 ± 0.005
+YOLOv5-nano,0.515 ± 0.004,0.396 ± 0.012
+SSDLite-MobileNetV3,0.559 ± 0.004,0.684 ± 0.005
+YOLOv8-nano,0.773 ± 0.006,0.522 ± 0.014
+EfficientDet-D0,2.352 ± 0.008,2.414 ± 0.016

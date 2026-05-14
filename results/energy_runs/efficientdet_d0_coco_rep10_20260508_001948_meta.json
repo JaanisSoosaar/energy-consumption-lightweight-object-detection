@@ -1,0 +1,17 @@
+{
+  "run_label": "efficientdet_d0_coco_rep10",
+  "timestamp": "20260508_001948",
+  "model": "efficientdet_d0",
+  "dataset": "coco",
+  "repetition": 10,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 183.6687022719998,
+  "wall_time_start": 1778188789.4195404,
+  "wall_time_end": 1778188973.0882428,
+  "n_inferences": 746,
+  "n_dataset_loops": 1,
+  "temp_start_c": 41.0,
+  "temp_end_c": 64.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/efficientdet_d0_coco_rep10_20260508_001948_rapl.csv"
+}

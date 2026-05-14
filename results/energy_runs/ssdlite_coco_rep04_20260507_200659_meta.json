@@ -1,0 +1,17 @@
+{
+  "run_label": "ssdlite_coco_rep04",
+  "timestamp": "20260507_200659",
+  "model": "ssdlite",
+  "dataset": "coco",
+  "repetition": 4,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 182.928105297,
+  "wall_time_start": 1778173619.8295503,
+  "wall_time_end": 1778173802.7576547,
+  "n_inferences": 3033,
+  "n_dataset_loops": 1,
+  "temp_start_c": 42.0,
+  "temp_end_c": 61.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/ssdlite_coco_rep04_20260507_200659_rapl.csv"
+}

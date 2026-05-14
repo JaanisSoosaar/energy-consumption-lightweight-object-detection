@@ -1,0 +1,17 @@
+{
+  "run_label": "ssdlite_kitti_rep03",
+  "timestamp": "20260507_193016",
+  "model": "ssdlite",
+  "dataset": "kitti",
+  "repetition": 3,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 182.91533617700043,
+  "wall_time_start": 1778171417.0455723,
+  "wall_time_end": 1778171599.960908,
+  "n_inferences": 2308,
+  "n_dataset_loops": 2,
+  "temp_start_c": 43.0,
+  "temp_end_c": 59.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/ssdlite_kitti_rep03_20260507_193016_rapl.csv"
+}

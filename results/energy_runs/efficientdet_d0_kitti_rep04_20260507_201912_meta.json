@@ -1,0 +1,17 @@
+{
+  "run_label": "efficientdet_d0_kitti_rep04",
+  "timestamp": "20260507_201912",
+  "model": "efficientdet_d0",
+  "dataset": "kitti",
+  "repetition": 4,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 183.80317707200084,
+  "wall_time_start": 1778174353.077875,
+  "wall_time_end": 1778174536.8810523,
+  "n_inferences": 709,
+  "n_dataset_loops": 1,
+  "temp_start_c": 43.0,
+  "temp_end_c": 59.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/efficientdet_d0_kitti_rep04_20260507_201912_rapl.csv"
+}

@@ -1,0 +1,17 @@
+{
+  "run_label": "idle_rep07",
+  "timestamp": "20260507_171212",
+  "model": "idle",
+  "dataset": "idle",
+  "repetition": 7,
+  "duration_requested_s": 180.0,
+  "duration_actual_s": 180.00051436899957,
+  "wall_time_start": 1778163133.0269692,
+  "wall_time_end": 1778163313.02748,
+  "n_inferences": 0,
+  "n_dataset_loops": 0,
+  "temp_start_c": 30.0,
+  "temp_end_c": 30.0,
+  "hostname": "jaanis-soosaar-HP-EliteBook-840-G8-Notebook-PC",
+  "rapl_csv": "/home/jaanis-soosaar/thesis/results/energy_runs/idle_rep07_20260507_171212_rapl.csv"
+}
